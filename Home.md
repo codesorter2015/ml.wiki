@@ -22,4 +22,11 @@ Classification - Given a patient with a tumor, we have to predict whether the tu
 
 Unsupervised Learning:
 Can you find some structure in the data?
-Given this data set, an unsupervised learning might decide that the data lives in two 
+Given this data set, an unsupervised learning might decide that the data lives in two clusters.
+
+Supervised learning algorithm break these data into two separate clusters, So this is called a clustering algorithm.
+
+Ex:
+Cohesive new stories 
+
+For Ex: Let's look here
